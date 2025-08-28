@@ -8,8 +8,7 @@ export default function NavBar() {
    <div className="navbar">
     <div className='links'>
       <Link to={'/'}>Shop</Link>
-      <Link to={'/cart'}>Cart</Link>
-        <ShoppingCartIcon size={32}/>
+      <Link to={'/cart'}><ShoppingCartIcon/></Link>
     </div>
    </div>
   )
